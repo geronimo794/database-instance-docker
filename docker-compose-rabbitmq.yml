@@ -4,7 +4,7 @@ services:
   # RabbitMQ
   ##########
   rabbitmq:
-    image: rabbitmq:4.2-management
+    image: rabbitmq:4.4-management
     environment:
       RABBITMQ_DEFAULT_USER: ${RABBITMQ_DEFAULT_USER}
       RABBITMQ_DEFAULT_PASS: ${RABBITMQ_DEFAULT_PASS}
